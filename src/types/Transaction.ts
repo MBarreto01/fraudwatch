@@ -1,0 +1,1 @@
+// Make new interface describing what will pass through transactions
