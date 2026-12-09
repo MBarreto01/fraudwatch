@@ -1,1 +1,5 @@
-// Make new interface describing what will pass through transactions
+export interface Transaction {
+    id: string;
+    amount: number;
+    riskScore: number;
+}

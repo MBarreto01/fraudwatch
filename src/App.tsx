@@ -1,5 +1,6 @@
 import './App.css'
 import MetricCard from './components/MetricCard'
+import { transactions } from './data/transactions'
 
 function App() { // defines our main React component
 
@@ -8,8 +9,8 @@ function App() { // defines our main React component
     <h1>FraudWatch</h1>
     <h2>Dashboard</h2>
     <div className="metrics-container">
-      <MetricCard title="Total Transactions" value={120}/>
-      <MetricCard title="High Priority" value={8}/>
+      <MetricCard title="Total Transactions" value={transactions.length}/>
+      <MetricCard title="High Priority" value={(transactions.filter(transaction => transaction.riskScore >= 70)).length}/>
       <MetricCard title="Pending Reviews" value={19}/>
       <MetricCard title="Resolved Alerts" value={12}/>
     </div>
