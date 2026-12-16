@@ -10,7 +10,8 @@ function App() { // defines our main React component
     <h2>Dashboard</h2>
     <div className="metrics-container">
       <MetricCard title="Total Transactions" value={transactions.length}/>
-      <MetricCard title="High Priority" value={(transactions.filter(transaction => transaction.riskScore >= 70)).length}/>
+      <MetricCard title="High Priority" value={(transactions.filter(transaction => transaction.riskScore >= 70 && 
+                                                                                    transaction.reviewStatus === "Pending")).length}/>
       <MetricCard title="Pending Reviews" value={19}/>
       <MetricCard title="Resolved Alerts" value={12}/>
     </div>
